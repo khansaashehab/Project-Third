@@ -1,0 +1,213 @@
+*{
+    box-sizing: border-box;
+    max-width: 1200px;
+}
+.page{
+    background-color: #dfd7d734;
+    border-radius: 20px;
+    margin: auto 150px;
+    display: grid;
+    width: 1200px;
+    grid-template-columns: repeat(10 , 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "head head head head head head head head head head"
+    "side side side sectio sectio sectio sectio sectio sectio sectio " ;
+}
+
+header{
+    grid-area: head;
+}
+header img {
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-position: cover;
+    background-repeat: no-repeat;
+}
+
+aside{
+    grid-area: side;
+    padding: 0 30px;
+    justify-self: start;
+}
+aside img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: -30px;
+}
+aside h2{
+    font-weight: bold;
+    line-height: 0;
+}
+aside .pre {
+    white-space: pre;
+}
+aside i{
+    padding: 5px;
+    margin-right: 5px;
+    border-radius: 50px;
+    color: rgb(17, 19, 19);
+}
+aside .sid-div{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    line-height: 0.5;
+    background-color: #eeeeee34;
+    border-top: 2px solid rgba(0, 0, 0, 0.103);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.103);
+    margin: 20px 0;
+}
+aside .boutton {
+    background-color: rgb(6, 6, 7);
+    border: none;
+    padding: 6px;
+    border-radius: 20px;
+    color: white;
+}
+aside .boutton i {
+    color: white;
+}
+aside button {
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.103);
+    padding: 5px;
+    border-radius: 50%;
+}
+aside button i{
+    color: black;
+    padding-right: 1px;
+}
+
+section{
+    grid-area: sectio;
+    margin: 20px;
+}
+section nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+section nav ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+section nav ul li a{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.103);
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+section .bot{
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.103);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+section .img{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* background-color: rgb(31, 31, 121); */
+    height: 600px;
+    gap: 10px 10px;
+    line-height: 0;
+}
+section .img-div-one{
+    display: flex;
+    background-color: #eeeeee34;
+    width: 200px;
+    height: 50px;
+    align-items: center;
+    gap: 25%;
+}
+section img{
+    border-radius: 10px;
+}
+section .img-div-two{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+section .img-div-two img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+section .img-div-two button{
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.023);
+    padding: 5px;
+    border-radius: 20%;
+}
+
+@media (max-width: 600px) {
+    .page {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "head"
+            "side"
+            "sectio";
+        width: 100%;
+        margin: auto;
+    }
+
+    header img {
+        height: 150px;
+    }
+
+    aside {
+        text-align: center;
+        padding: 10px;
+    }
+
+    aside img {
+        width: 80px;
+        height: 80px;
+        margin-top: -40px;
+    }
+
+    section nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    section nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section .img {
+        grid-template-columns: 1fr;
+        /* كل صورة تاخد صف كامل */
+        height: auto;
+    }
+
+    section .imges img {
+        width: 100%;
+        height: auto;
+    }
+
+    section .img-div-one {
+        width: 100%;
+        gap: 10%;
+    }
+
+    section .img-div-two {
+        display: flex;
+        align-items: center;
+
+    }
+        section .img-div-two img{
+            flex: 0 o auto;
+            width: 50px;
+            height: 50px;
+        }
+}
